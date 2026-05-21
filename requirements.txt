@@ -1,0 +1,2 @@
+# No external packages required - 100% offline!
+# This chatbot uses only Python standard library.
