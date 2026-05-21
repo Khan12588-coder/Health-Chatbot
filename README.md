@@ -13,6 +13,6 @@ Create a chatbot that answers general health-related questions using prompt engi
 
 ## 🛠️ How to Run (Simple & Offline)
 1. Ensure **Python 3.x** is installed (tested on Python 3.14).
-2. Run the chatbot — **no installation or dependencies required**:
+2. Run the chatbot **no installation or dependencies required**:
    ```bash
    python src/main.py
